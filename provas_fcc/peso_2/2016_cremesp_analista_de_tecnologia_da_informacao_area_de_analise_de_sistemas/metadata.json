@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista de Tecnologia da Informação - Área de Análise de Sistemas",
+  "ano": 2016,
+  "orgao_catalogo": "CREMESP",
+  "banca": "FCC",
+  "peso": 2,
+  "match_pci": {
+    "cargo": "Analista de Tecnologia da Informação - Área de Análise de Sistemas",
+    "ano": 2016,
+    "orgao": "CREMESP",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-area-de-analise-de-sistemas-cremesp-fcc-2016"
+  },
+  "links_extraidos": {
+    "prova_url": "https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-area-de-analise-de-sistemas-cremesp-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+%C3%81rea+de+An%C3%A1lise+de+Sistemas+-+CREMESP",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/35429242/a0c9a5ae99a2/gabarito.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

@@ -1,0 +1,301 @@
+Catálogo carregado: 46 provas
+[SCAN] https://www.pciconcursos.com.br/provas/tecnologia-da-informacao-fcc
+[SCAN] https://www.pciconcursos.com.br/provas/analista-judiciario-tecnologia-da-informacao
+Entradas coletadas do PCI: 100
+[MATCH] 2016 | TRT 23ª | Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+        PCI -> TRT 23ª | Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/24150123/df85361ce29b/prova_h08_tipo_001.pdf
+   -> prova.pdf OK
+[MATCH] 2016 | TRT 14ª | Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+        PCI -> TRT 14ª | Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/24224855/cc3aa6cd6c88/prova_c03_tipo_001.pdf
+   -> prova.pdf OK
+[MATCH] 2015 | TRT 9ª | Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+        PCI -> TRT 9ª | Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/23621286/586ef4ce4d60/prova_d04_tipo_001.pdf
+   -> prova.pdf OK
+[MATCH] 2012 | TRT 6ª | Analista Judiciário - Apoio Especializado/Tecnologia da Informação
+        PCI -> TRT 6ª | Analista Judiciário - Apoio Especializado/Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/17725104/5658bba2ec64/prova_t20_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/17725104/1045d70c097a/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2017 | TRT 24ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 24ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-24-fcc-2017&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+24%C2%AA
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-24-fcc-2017&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+24%C2%AA
+      tentando: https://www.pciconcursos.com.br/provas/25868628/86f65ddb8d11/gabaritos.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/25868628/86f65ddb8d11/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2017 | TRT 11ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 11ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-11-fcc-2017&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+11%C2%AA
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-11-fcc-2017&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+11%C2%AA
+      tentando: https://www.pciconcursos.com.br/provas/25807168/430a8358fd48/gabarito.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/25807168/430a8358fd48/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2015 | TRT 15ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 15ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-15-fcc-2015&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+15%C2%AA
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-15-fcc-2015&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+15%C2%AA
+      tentando: https://www.pciconcursos.com.br/provas/22293885/d20b194bc68d/gabaritos.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/22293885/d20b194bc68d/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2015 | TRT 3ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 3ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/22775455/0dc27c8a30aa/prova_a28_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/22775455/79e53e9f95cd/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2015 | TRT 4ª | Analista Judiciário - Tecnologia Da Informação
+        PCI -> TRT 4ª | Analista Judiciário - Tecnologia Da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-4-fcc-2015&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+Da+Informa%C3%A7%C3%A3o+-+TRT+4%C2%AA
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-4-fcc-2015&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+Da+Informa%C3%A7%C3%A3o+-+TRT+4%C2%AA
+      tentando: https://www.pciconcursos.com.br/provas/23071892/c3e07e74f490/gabaritos_todos_cargos.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/23071892/c3e07e74f490/gabaritos_todos_cargos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2014 | TRT 1ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 1ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/21116200/1c26e6539c14/prova_a01_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/21116200/c24d925e2dd1/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2014 | TRT 13ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 13ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/21026400/efaf5562becc/prova_k11_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/21026400/e3042e42ce6c/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2014 | TRT 16ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 16ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/20034182/306801b8c5eb/prova_j10_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/20034182/d2646b9d5532/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2014 | TRT 2ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 2ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/20011515/b90b380052db/prova_d04_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/20011515/0307062aea1b/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2013 | TRT 5ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 5ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-5-fcc-2013&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+5%C2%AA
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-5-fcc-2013&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+5%C2%AA
+      tentando: https://www.pciconcursos.com.br/provas/19604659/9fbbfb357750/gabaritos.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/19604659/9fbbfb357750/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2013 | TRT 15ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 15ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/19568435/bab71985d8a3/prova_d_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/19568435/d17b2be80483/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2013 | TRT 18º | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 18º | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/19314644/4d2bac345278/prova_e05_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/19314644/f8f848b87562/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2013 | TRT 12ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 12ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/19256569/c1e49439c454/prova_e05_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/19256569/3ab6a1eb2cff/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2013 | TRT 9ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 9ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/18610453/5294e2f3d7a8/analista_jud_tec_informacao_prova_e05_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/18610453/a32eaba4085e/atribuicao_alteracao_de_gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2010 | MPE/RN | Analista de Tecnologia da Informação - Engenharia de Software Desenvolvimento de Sistemas
+        PCI -> MPE/RN | Analista de Tecnologia da Informação - Engenharia de Software/ Desenvolvimento de Sistemas
+      tentando: https://www.pciconcursos.com.br/provas/14648634/fe4ebe488e4e/prova_a01_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/14648634/7258b9fbfbb8/gabaritos_mpe_rn.pdf
+   -> gabarito.pdf OK
+[MATCH] 2012 | MPE/RN | Analista do Ministério Público Estadual - Suporte Técnico - Tecnologia da Informação
+        PCI -> MPE/RN | Analista do Ministério Público Estadual - Suporte Técnico - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/17495097/a8513c97e607/prova_l11_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/17495097/2e859e0cc2d9/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2012 | TRT 11ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 11ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/16548234/4d2edcbbfe95/prova_04_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/16548234/bb0fd7ae11f2/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2011 | TRT 19ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 19ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15995444/649a087eec6d/prova_a01_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15995444/78d4d8fd0fa9/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2011 | TRT 24ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 24ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15605492/5bd8d030f2d6/prova_g07_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15605492/ecf17e3f7b27/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2011 | TRT 4ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 4ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15626195/0d064943bdaf/prova_at_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15626195/2963f0389c20/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2011 | TRT 14ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 14ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15705328/05cc9c91422a/prova_f06_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15705328/e2053566c441/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2011 | TRT 1ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 1ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15765776/745bc5a0b6ae/prova_h08_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15765776/be23723683b4/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2011 | TRT 23ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 23ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15830319/42a1a83654b4/prova_ax_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15830319/d6613ab32ba3/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2010 | TRT 9ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 9ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15025633/6cb432636375/prova_i09_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15025633/6cca1801b601/gabaritos_trt9.pdf
+   -> gabarito.pdf OK
+[MATCH] 2010 | TRT 22ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 22ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15384359/78ba1506e1e7/prova_d04_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15384359/86ce07aaffce/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2010 | TRT 8ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 8ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/15317891/3981e61e5e35/prova_d04_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/15317891/88bb50e80f63/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2010 | TRT 20ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 20ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/14660015/83be1608c9ee/analista_administrativo_informatica_prova.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/14660015/03c63e9493d5/gabaritos_trt_20.pdf
+   -> gabarito.pdf OK
+[MATCH] 2014 | TCE/GO | Analista de Controle Externo - Tecnologia da Informação
+        PCI -> TCE/GO | Analista de Controle Externo - Tecnologia da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-controle-externo-tecnologia-da-informacao-tce-go-fcc-2014&text=Prova%3A+Analista+de+Controle+Externo+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TCE%2FGO
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-controle-externo-tecnologia-da-informacao-tce-go-fcc-2014&text=Prova%3A+Analista+de+Controle+Externo+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TCE%2FGO
+      tentando: https://www.pciconcursos.com.br/provas/21436934/0e3eb5fc3885/gabaritos.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/21436934/0e3eb5fc3885/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2012 | TCE/AP | Analista de Controle Externo - Tecnologia da Informação
+        PCI -> TCE/AP | Analista de Controle Externo - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/16698881/3d5b64c7e412/prova_f06_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/16698881/c43d47237aa1/gabaritos.pdf
+   -> gabarito.pdf OK
+[MATCH] 2008 | TCE/CE | Analista - Auditoria de Tecnologia da Informação
+        PCI -> TCE/CE | Analista - Auditoria de Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/11429746/f99c0ec81b62/prova.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/11429746/284627dfb664/gabarito_final.pdf
+   -> gabarito.pdf OK
+[MATCH] 2016 | CREMESP | Analista de Tecnologia da Informação - Área de Análise de Sistemas
+        PCI -> CREMESP | Analista de Tecnologia da Informação - Área de Análise de Sistemas
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-area-de-analise-de-sistemas-cremesp-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+%C3%81rea+de+An%C3%A1lise+de+Sistemas+-+CREMESP
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-area-de-analise-de-sistemas-cremesp-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+%C3%81rea+de+An%C3%A1lise+de+Sistemas+-+CREMESP
+      tentando: https://www.pciconcursos.com.br/provas/35429242/a0c9a5ae99a2/gabarito.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/35429242/a0c9a5ae99a2/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2016 | CREMESP | Analista de Tecnologia da Informação - Área de Administração de Banco de Dados
+        PCI -> CREMESP | Analista de Tecnologia da Informação - Área de Administração de Banco de Dados
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-area-de-administracao-de-banco-de-dados-cremesp-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+%C3%81rea+de+Administra%C3%A7%C3%A3o+de+Banco+de+Dados+-+CREMESP
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-area-de-administracao-de-banco-de-dados-cremesp-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+%C3%81rea+de+Administra%C3%A7%C3%A3o+de+Banco+de+Dados+-+CREMESP
+      tentando: https://www.pciconcursos.com.br/provas/35429191/7a8ecba0b197/gabarito.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/35429191/7a8ecba0b197/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2016 | SANASA Campinas | Analista de Tecnologia da Informação - Análise e Desenvolvimento
+        PCI -> SANASA Campinas | Analista de Tecnologia da Informação - Análise e Desenvolvimento
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-analise-e-desenvolvimento-sanasa-campinas-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+An%C3%A1lise+e+Desenvolvimento+-+SANASA+Campinas
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-analise-e-desenvolvimento-sanasa-campinas-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+An%C3%A1lise+e+Desenvolvimento+-+SANASA+Campinas
+      tentando: https://www.pciconcursos.com.br/provas/35515670/edcff70bc28c/gabarito.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/35515670/edcff70bc28c/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2016 | SANASA Campinas | Analista de Tecnologia da Informação - Suporte de Infraestrutura TI
+        PCI -> SANASA Campinas | Analista de Tecnologia da Informação - Suporte de Infraestrutura TI
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-suporte-de-infraestrutura-ti-sanasa-campinas-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+Suporte+de+Infraestrutura+TI+-+SANASA+Campinas
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-suporte-de-infraestrutura-ti-sanasa-campinas-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+Suporte+de+Infraestrutura+TI+-+SANASA+Campinas
+      tentando: https://www.pciconcursos.com.br/provas/35515759/c2b8e9d56a51/gabarito.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/35515759/c2b8e9d56a51/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2019 | AFAP | Analista de Fomento - Tecnologia da Informação
+        PCI -> AFAP | Analista de Fomento - Tecnologia da Informação
+      tentando: https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-fomento-tecnologia-da-informacao-afap-fcc-2019&text=Prova%3A+Analista+de+Fomento+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+AFAP
+      content-type html (bloqueio?): https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-fomento-tecnologia-da-informacao-afap-fcc-2019&text=Prova%3A+Analista+de+Fomento+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+AFAP
+      tentando: https://www.pciconcursos.com.br/provas/35516787/b660266735c0/gabarito.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/35516787/b660266735c0/gabarito.pdf
+   -> gabarito.pdf OK
+[MATCH] 2009 | TRT 16ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 16ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/11543770/a178de4ce226/prova_l09_tipo_004.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/11543770/a178de4ce226/prova_l09_tipo_004.pdf
+   -> gabarito.pdf OK
+[MATCH] 2009 | TRT 3ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 3ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/13229439/18d87ab6e783/prova_t19_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/13229439/7441d18c8531/gabaritos_trt_3.pdf
+   -> gabarito.pdf OK
+[MATCH] 2009 | TRT 15ª | Analista Judiciário - Tecnologia da Informação
+        PCI -> TRT 15ª | Analista Judiciário - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/11870767/8f06e6674c6c/prova_e_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/11870767/8f06e6674c6c/prova_e_tipo_001.pdf
+   -> gabarito.pdf OK
+[MATCH] 2009 | TCE/GO | Analista de Controle Externo - Tecnologia da Informação
+        PCI -> TCE/GO | Analista de Controle Externo - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/12941193/a281ddec8a73/prova_j10_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/12941193/fa773e118d13/gabaritos_tce_go_2009.pdf
+   -> gabarito.pdf OK
+[MATCH] 2009 | SEFAZ/SP | Agente Fiscal de Renda - Tecnologia da Informação
+        PCI -> SEFAZ/SP | Agente Fiscal de Renda - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/12244713/fe4fcabd32cb/prova_b02_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/12244713/6a62f4aa973d/gabaritos_sefaz.pdf
+   -> gabarito.pdf OK
+[MATCH] 2013 | SEFAZ/SP | Agente Fiscal de Rendas - Tecnologia da Informação
+        PCI -> SEFAZ/SP | Agente Fiscal de Rendas - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/18745079/446b4ae3b1e9/conhec_basicos_prova_b02_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/18745079/446b4ae3b1e9/conhec_basicos_prova_b02_tipo_001.pdf
+   -> gabarito.pdf OK
+[MATCH] 2010 | Assembleia Legislativa/SP | Agente Técnico Legislativo - Tecnologia da Informação
+        PCI -> Assembleia Legislativa/SP | Agente Técnico Legislativo - Tecnologia da Informação
+      tentando: https://www.pciconcursos.com.br/provas/14383867/e8322ed68daa/prova_q17_tipo_001.pdf
+   -> prova.pdf OK
+      tentando: https://www.pciconcursos.com.br/provas/14383867/508215b48aa7/gabaritos_alesp.pdf
+   -> gabarito.pdf OK
+============================================================
+Concluído. Pastas completas: 46
+Pastas para revisão: 0
+Saída em: /home/alysson/python-downloads/fcc-dataset/provas_fcc
+============================================================

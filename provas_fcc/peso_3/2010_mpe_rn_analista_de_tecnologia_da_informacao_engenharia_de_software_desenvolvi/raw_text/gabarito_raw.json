@@ -1,0 +1,16 @@
+{
+  "method": "native_text",
+  "tool": "pdfplumber",
+  "tool_version": "0.11.9",
+  "extracted_at": "2026-05-23T22:38:10.456692+00:00",
+  "char_count": 1739,
+  "content_chars": 1566,
+  "needs_ocr": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "pcimarkpci MDAwMDowMDAwOjAwMDA6MDAwMDowMDAwOmZmZmY6YmIxMzpkZjUy:VGh1LCAyMSBNYXkgMjAyNiAxOTowMzoxNSAtMDMwMA==\nMinistério Público do Estado do Rio Grande do Norte\nAnalista de Tecnologia da Informação e Agente Administrativo\nDivulgação do Gabarito\nConh. Gerais/Conh. Específicos\nCargo ou Opção: A01 - AN TEC DA INFO - ESPEC. ENG DE SOFT/DESENV DE SIST\nTipo Gabarito: 1\n001 - C 011 - C 021 - E 031 - D 041 - B 051 - C 061 - C 071 - C\n002 - D 012 - E 022 - C 032 - B 042 - A 052 - B 062 - A 072 - B\n003 - E 013 - C 023 - A 033 - C 043 - E 053 - A 063 - B 073 - A\n004 - B 014 - A 024 - D 034 - E 044 - D 054 - D 064 - D 074 - D\n005 - A 015 - C 025 - E 035 - A 045 - C 055 - E 065 - E 075 - E\n006 - A 016 - E 026 - D 036 - E 046 - E 056 - E 066 - B\n007 - B 017 - C 027 - C 037 - A 047 - A 057 - D 067 - A\n008 - C 018 - A 028 - A 038 - D 048 - B 058 - A 068 - A\n009 - E 019 - B 029 - B 039 - B 049 - C 059 - B 069 - B\n010 - E 020 - D 030 - E 040 - C 050 - D 060 - C 070 - E\nConh. Gerais/Conh. Específicos\nCargo ou Opção: B02 - AN TEC DA INFO - ESPEC. SUPORTE TECNICO\nTipo Gabarito: 1\n001 - C 011 - C 021 - E 031 - E 041 - C 051 - A 061 - C 071 - A\n002 - D 012 - E 022 - D 032 - D 042 - C 052 - B 062 - D 072 - A\n003 - E 013 - C 023 - B 033 - C 043 - D 053 - C 063 - D 073 - B\n004 - B 014 - A 024 - C 034 - A 044 - A 054 - D 064 - B 074 - E\n005 - A 015 - C 025 - A 035 - B 045 - A 055 - E 065 - B 075 - E\n006 - A 016 - B 026 - B 036 - B 046 - D 056 - C 066 - C\n007 - B 017 - E 027 - A 037 - E 047 - E 057 - D 067 - D\n008 - C 018 - C 028 - D 038 - E 048 - B 058 - E 068 - E\n009 - E 019 - A 029 - C 039 - B 049 - C 059 - A 069 - A\n010 - E 020 - D 030 - E 040 - B 050 - D 060 - A 070 - C\nwww.pciconcursos.com.br(cid:13)(cid:10) www.pciconcursos.com.br"
+    }
+  ],
+  "exam_folder": "provas_fcc/peso_3/2010_mpe_rn_analista_de_tecnologia_da_informacao_engenharia_de_software_desenvolvi"
+}

@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista de Controle Externo - Tecnologia da Informação",
+  "ano": 2012,
+  "orgao_catalogo": "TCE/AP",
+  "banca": "FCC",
+  "peso": 2,
+  "match_pci": {
+    "cargo": "Analista de Controle Externo - Tecnologia da Informação",
+    "ano": 2012,
+    "orgao": "TCE/AP",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-de-controle-externo-tecnologia-da-informacao-tce-ap-fcc-2012"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/16698881/3d5b64c7e412/prova_f06_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/16698881/c43d47237aa1/gabaritos.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

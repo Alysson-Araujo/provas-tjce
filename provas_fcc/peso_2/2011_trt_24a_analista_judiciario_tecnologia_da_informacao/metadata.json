@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2011,
+  "orgao_catalogo": "TRT 24ª",
+  "banca": "FCC",
+  "peso": 2,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Tecnologia da Informação",
+    "ano": 2011,
+    "orgao": "TRT 24ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-24-fcc-2011"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/15605492/5bd8d030f2d6/prova_g07_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/15605492/ecf17e3f7b27/gabaritos.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

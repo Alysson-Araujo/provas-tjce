@@ -1,0 +1,16 @@
+{
+  "method": "native_text",
+  "tool": "pdfplumber",
+  "tool_version": "0.11.9",
+  "extracted_at": "2026-05-23T22:37:35.671792+00:00",
+  "char_count": 1909,
+  "content_chars": 1752,
+  "needs_ocr": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "pcimarkpci MDAwMDowMDAwOjAwMDA6MDAwMDowMDAwOmZmZmY6YmIxMzpkZjUy:VGh1LCAyMSBNYXkgMjAyNiAxOTowMzoyNCAtMDMwMA==\nC. Gerais / C. Específicos\nCargo ou opção A01 - AN JUD - APOIO ESP TECNOLOGIA DA INFORMAÇÃO\nTipo gabarito 1\n001 - A 011 - A 021 - C 031 - B 041 - D 051 - B\n002 - B 012 - B 022 - D 032 - B 042 - D 052 - D\n003 - A 013 - E 023 - C 033 - D 043 - C 053 - C\n004 - C 014 - C 024 - A 034 - E 044 - E 054 - E\n005 - C 015 - D 025 - B 035 - A 045 - B 055 - A\n006 - B 016 - B 026 - E 036 - A 046 - C 056 - A\n007 - E 017 - A 027 - D 037 - C 047 - A 057 - C\n008 - D 018 - C 028 - E 038 - B 048 - E 058 - D\n009 - D 019 - E 029 - C 039 - E 049 - A 059 - B\n010 - E 020 - D 030 - A 040 - D 050 - B 060 - E\nC. Gerais / C. Específicos\nCargo ou opção B02 - AN JUD - APOIO ESP ARQUIVOLOGIA\nTipo gabarito 1\n001 - A 011 - A 021 - B 031 - B 041 - B 051 - D\n002 - B 012 - B 022 - A 032 - A 042 - E 052 - C\n003 - A 013 - E 023 - D 033 - C 043 - C 053 - E\n004 - C 014 - C 024 - C 034 - E 044 - A 054 - A\n005 - C 015 - D 025 - E 035 - D 045 - D 055 - B\n006 - B 016 - B 026 - D 036 - C 046 - A 056 - A\n007 - E 017 - A 027 - E 037 - B 047 - C 057 - D\n008 - D 018 - C 028 - C 038 - D 048 - B 058 - E\n009 - D 019 - E 029 - A 039 - E 049 - E 059 - B\n010 - E 020 - D 030 - B 040 - A 050 - D 060 - C\nC. Gerais / C. Específicos\nCargo ou opção C03 - TÉC JUD - APOIO ESP TECNOLOGIA DA INFORMAÇÃO\nTipo gabarito 1\n001 - C 011 - C 021 - B 031 - B 041 - B 051 - D\n002 - A 012 - E 022 - E 032 - A 042 - B 052 - E\n003 - B 013 - E 023 - D 033 - D 043 - E 053 - C\n004 - C 014 - A 024 - A 034 - A 044 - D 054 - D\n005 - E 015 - D 025 - D 035 - E 045 - D 055 - A\n006 - A 016 - B 026 - D 036 - E 046 - C 056 - E\n007 - E 017 - A 027 - B 037 - C 047 - A 057 - B\n008 - D 018 - D 028 - E 038 - C 048 - C 058 - A\n009 - D 019 - B 029 - C 039 - B 049 - B 059 - B\n010 - B 020 - C 030 - C 040 - A 050 - C 060 - D\nwww.pciconcursos.com.br www.pciconcursos.com.br"
+    }
+  ],
+  "exam_folder": "provas_fcc/peso_2/2011_trt_19a_analista_judiciario_tecnologia_da_informacao"
+}

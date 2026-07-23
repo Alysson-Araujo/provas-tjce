@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2009,
+  "orgao_catalogo": "TRT 3ª",
+  "banca": "FCC",
+  "peso": 1,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Tecnologia da Informação",
+    "ano": 2009,
+    "orgao": "TRT 3ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-3-fcc-2009"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/13229439/18d87ab6e783/prova_t19_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/13229439/7441d18c8531/gabaritos_trt_3.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

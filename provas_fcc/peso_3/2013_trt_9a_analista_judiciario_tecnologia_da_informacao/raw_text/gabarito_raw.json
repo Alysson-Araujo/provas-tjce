@@ -1,0 +1,16 @@
+{
+  "method": "native_text",
+  "tool": "pdfplumber",
+  "tool_version": "0.11.9",
+  "extracted_at": "2026-05-23T22:38:50.681812+00:00",
+  "char_count": 1357,
+  "content_chars": 1200,
+  "needs_ocr": true,
+  "pages": [
+    {
+      "page": 1,
+      "text": "pcimarkpci MDAwMDowMDAwOjAwMDA6MDAwMDowMDAwOmZmZmY6YmIxMzpkZjUy:VGh1LCAyMSBNYXkgMjAyNiAxOTowMzoxMiAtMDMwMA==\nATRIBUIÇÃO DE QUESTÕES E ALTERAÇÃO DE GABARITOS\nQUESTÕES ATRIBUÍDAS\nTécnico Judiciário – Área Administrativa – Especialidade Segurança (G07)\nTécnico Judiciário – Área Apoio Especializado – Especialidade Tecnologia da Informação (H08)\nTécnico Judiciário – Área Apoio Especializado – Especialidade Enfermagem (I09)\nQuestão 30 tipo 1\nQuestão 30 tipo 2\nQuestão 26 tipo 3\nQuestão 26 tipo 4\nQuestão 27 tipo 5\nTécnico Judiciário – Área Administrativa (F06)\nQuestão 41 tipo 1\nQuestão 41 tipo 2\nQuestão 38 tipo 3\nQuestão 38 tipo 4\nQuestão 39 tipo 5\nQuestão 54 tipo 1\nQuestão 54 tipo 2\nQuestão 55 tipo 3\nQuestão 55 tipo 4\nQuestão 56 tipo 5\nTécnico Judiciário – Área Administrativa – Especialidade Segurança (G07)\nQuestão 51 tipo 1\nQuestão 51 tipo 2\nQuestão 52 tipo 3\nQuestão 52 tipo 4\nQuestão 49 tipo 5\nQuestão 52 tipo 1\nQuestão 52 tipo 2\nQuestão 49 tipo 3\nQuestão 49 tipo 4\nQuestão 50 tipo 5\nALTERAÇÃO DE GABARITOS\nTécnico Judiciário – Área Administrativa (F06)\nQuestão 26 tipo 1 C\nQuestão 26 tipo 2 D\nQuestão 27 tipo 3 D\nQuestão 27 tipo 4 E\nQuestão 28 tipo 5 E\nAnalista Judiciário – Área Administrativa (C03)\nQuestão 60 tipo 1 A\nQuestão 60 tipo 2 B\nQuestão 55 tipo 3 B\nQuestão 55 tipo 4 C\nQuestão 56 tipo 5 C\nwww.pciconcursos.com.br\nwww.pciconcursos.com.br"
+    }
+  ],
+  "exam_folder": "provas_fcc/peso_3/2013_trt_9a_analista_judiciario_tecnologia_da_informacao"
+}

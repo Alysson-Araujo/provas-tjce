@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista do Ministério Público Estadual - Suporte Técnico - Tecnologia da Informação",
+  "ano": 2012,
+  "orgao_catalogo": "MPE/RN",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista do Ministério Público Estadual - Suporte Técnico - Tecnologia da Informação",
+    "ano": 2012,
+    "orgao": "MPE/RN",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-do-ministerio-publico-estadual-suporte-tecnico-tecnologia-da-informacao-mpe-rn-fcc-2012"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/17495097/a8513c97e607/prova_l11_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/17495097/2e859e0cc2d9/gabaritos.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

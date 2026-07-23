@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2014,
+  "orgao_catalogo": "TRT 13ª",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Tecnologia da Informação",
+    "ano": 2014,
+    "orgao": "TRT 13ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-13-fcc-2014"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/21026400/efaf5562becc/prova_k11_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/21026400/e3042e42ce6c/gabarito.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

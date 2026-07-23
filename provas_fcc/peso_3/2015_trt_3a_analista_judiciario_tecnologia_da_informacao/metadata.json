@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2015,
+  "orgao_catalogo": "TRT 3ª",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Tecnologia da Informação",
+    "ano": 2015,
+    "orgao": "TRT 3ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-3-fcc-2015"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/22775455/0dc27c8a30aa/prova_a28_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/22775455/79e53e9f95cd/gabaritos.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

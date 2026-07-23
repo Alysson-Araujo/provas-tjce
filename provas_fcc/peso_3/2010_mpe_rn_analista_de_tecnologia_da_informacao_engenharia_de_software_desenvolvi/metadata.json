@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista de Tecnologia da Informação - Engenharia de Software Desenvolvimento de Sistemas",
+  "ano": 2010,
+  "orgao_catalogo": "MPE/RN",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista de Tecnologia da Informação - Engenharia de Software/ Desenvolvimento de Sistemas",
+    "ano": 2010,
+    "orgao": "MPE/RN",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-engenharia-de-software-desenvolvimento-de-sistemas-mpe-rn-fcc-2010"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/14648634/fe4ebe488e4e/prova_a01_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/14648634/7258b9fbfbb8/gabaritos_mpe_rn.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

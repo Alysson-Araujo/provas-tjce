@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista de Tecnologia da Informação - Análise e Desenvolvimento",
+  "ano": 2016,
+  "orgao_catalogo": "SANASA Campinas",
+  "banca": "FCC",
+  "peso": 2,
+  "match_pci": {
+    "cargo": "Analista de Tecnologia da Informação - Análise e Desenvolvimento",
+    "ano": 2016,
+    "orgao": "SANASA Campinas",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-analise-e-desenvolvimento-sanasa-campinas-fcc-2016"
+  },
+  "links_extraidos": {
+    "prova_url": "https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-de-tecnologia-da-informacao-analise-e-desenvolvimento-sanasa-campinas-fcc-2016&text=Prova%3A+Analista+de+Tecnologia+da+Informa%C3%A7%C3%A3o+-+An%C3%A1lise+e+Desenvolvimento+-+SANASA+Campinas",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/35515670/edcff70bc28c/gabarito.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

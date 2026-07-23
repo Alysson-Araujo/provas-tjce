@@ -1,0 +1,376 @@
+CATÁLOGO
+{
+  "cargo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "ano": 2016,
+  "orgao": "TRT 14ª",
+  "banca": "FCC",
+  "peso": 3
+}
+
+MATCH PCI
+{
+  "cargo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "ano": 2016,
+  "orgao": "TRT 14ª",
+  "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016"
+}
+
+LINKS EXTRAÍDOS
+{
+  "prova_url": "https://www.pciconcursos.com.br/provas/",
+  "gabarito_url": "https://www.pciconcursos.com.br/provas/24224855/51ed60690d7e/gabarito.pdf",
+  "candidates": [
+    {
+      "text": "",
+      "href": "https://www.pciconcursos.com.br/"
+    },
+    {
+      "text": "22.554 vagas em concursos",
+      "href": "https://www.pciconcursos.com.br/concursos/"
+    },
+    {
+      "text": "apostilas",
+      "href": "https://www.pciconcursos.com.br/apostilas/"
+    },
+    {
+      "text": "notícias",
+      "href": "https://www.pciconcursos.com.br/noticias/"
+    },
+    {
+      "text": "266.347 provas",
+      "href": "https://www.pciconcursos.com.br/provas/"
+    },
+    {
+      "text": "contato",
+      "href": "https://www.pciconcursos.com.br/contato/"
+    },
+    {
+      "text": "página\n                    inicial",
+      "href": "https://www.pciconcursos.com.br/"
+    },
+    {
+      "text": "apostilas",
+      "href": "https://www.pciconcursos.com.br/apostilas/"
+    },
+    {
+      "text": "notícias",
+      "href": "https://www.pciconcursos.com.br/noticias/"
+    },
+    {
+      "text": "concursos",
+      "href": "https://www.pciconcursos.com.br/concursos/"
+    },
+    {
+      "text": "nacional",
+      "href": "https://www.pciconcursos.com.br/concursos/nacional/"
+    },
+    {
+      "text": "sudeste",
+      "href": "https://www.pciconcursos.com.br/concursos/sudeste/"
+    },
+    {
+      "text": "sul",
+      "href": "https://www.pciconcursos.com.br/concursos/sul/"
+    },
+    {
+      "text": "norte",
+      "href": "https://www.pciconcursos.com.br/concursos/norte/"
+    },
+    {
+      "text": "nordeste",
+      "href": "https://www.pciconcursos.com.br/concursos/nordeste/"
+    },
+    {
+      "text": "centro-oeste",
+      "href": "https://www.pciconcursos.com.br/concursos/centrooeste/"
+    },
+    {
+      "text": "últimas",
+      "href": "https://www.pciconcursos.com.br/ultimas/"
+    },
+    {
+      "text": "mcp e gpt",
+      "href": "https://www.pciconcursos.com.br/mcp-e-gpt"
+    },
+    {
+      "text": "professores",
+      "href": "https://www.pciconcursos.com.br/professores/"
+    },
+    {
+      "text": "previstos",
+      "href": "https://www.pciconcursos.com.br/previstos/"
+    },
+    {
+      "text": "cargos",
+      "href": "https://www.pciconcursos.com.br/cargos/"
+    },
+    {
+      "text": "cidades",
+      "href": "https://www.pciconcursos.com.br/concursos/cidades/"
+    },
+    {
+      "text": "vagas",
+      "href": "https://www.pciconcursos.com.br/vagas/"
+    },
+    {
+      "text": "simulados",
+      "href": "https://www.pciconcursos.com.br/simulados/"
+    },
+    {
+      "text": "provas",
+      "href": "https://www.pciconcursos.com.br/provas/"
+    },
+    {
+      "text": "aulas",
+      "href": "https://www.pciconcursos.com.br/aulas/"
+    },
+    {
+      "text": "organizadoras",
+      "href": "https://www.pciconcursos.com.br/organizadoras/"
+    },
+    {
+      "text": "colaborar",
+      "href": "https://www.pciconcursos.com.br/colaborar/"
+    },
+    {
+      "text": "contato",
+      "href": "https://www.pciconcursos.com.br/contato/"
+    },
+    {
+      "text": "",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016"
+    },
+    {
+      "text": "início",
+      "href": "https://www.pciconcursos.com.br"
+    },
+    {
+      "text": "provas",
+      "href": "https://www.pciconcursos.com.br/provas/"
+    },
+    {
+      "text": "mais acessadas",
+      "href": "https://www.pciconcursos.com.br/provas/top"
+    },
+    {
+      "text": "organizadoras",
+      "href": "https://www.pciconcursos.com.br/organizadoras/"
+    },
+    {
+      "text": "colabore enviando provas",
+      "href": "https://www.pciconcursos.com.br/colaborar/"
+    },
+    {
+      "text": "analista judiciário - apoio especializado - tecnologia da informação",
+      "href": "https://www.pciconcursos.com.br/provas/analista-judiciario-apoio-especializado-tecnologia-da-informacao-abrangente"
+    },
+    {
+      "text": "trt 14ª",
+      "href": "https://www.pciconcursos.com.br/provas/trt-14"
+    },
+    {
+      "text": "fcc",
+      "href": "https://www.pciconcursos.com.br/provas/fcc"
+    },
+    {
+      "text": "ver prova-c03-tipo-001.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/24224855/cc3aa6cd6c88/prova_c03_tipo_001.pdf"
+    },
+    {
+      "text": "ver gabarito.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/24224855/51ed60690d7e/gabarito.pdf"
+    },
+    {
+      "text": "baixar prova-c03-tipo-001.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/24224855/cc3aa6cd6c8/prova_c03_tipo_001.pdf"
+    },
+    {
+      "text": "baixar gabarito.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/24224855/51ed60690d7/gabarito.pdf"
+    },
+    {
+      "text": "compartilhar prova-c03-tipo-001.pdf",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "compartilhar gabarito.pdf",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016"
+    },
+    {
+      "text": "",
+      "href": "https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016&text=Prova%3A+Analista+Judici%C3%A1rio+-+Apoio+Especializado+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+14%C2%AA"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016&title=Prova%3A+Analista+Judici%C3%A1rio+-+Apoio+Especializado+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+14%C2%AA&summary=PCI+Concursos+%3A%3A+Provas+para+Download&source=PCIConcursos"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016"
+    },
+    {
+      "text": "",
+      "href": "https://x.com/intent/tweet?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016&text=Prova%3A+Analista+Judici%C3%A1rio+-+Apoio+Especializado+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+14%C2%AA"
+    },
+    {
+      "text": "",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016"
+    },
+    {
+      "text": "voltar",
+      "href": "javascript:window.history.go(-1);"
+    },
+    {
+      "text": "nav brasil retifica concurso público com salários de até r$ 10.868,68",
+      "href": "https://www.pciconcursos.com.br/noticias/nav-brasil-retifica-concurso-publico-com-salarios-de-ate-10868"
+    },
+    {
+      "text": "prefeitura de bragança paulista - sp publica cinco editais de concursos públicos",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braganca-paulista-sp-publica-cinco-editais-de-concursos-publicos"
+    },
+    {
+      "text": "pirapora do bom jesus - sp abre editais de concurso e processo seletivo para diversos cargos",
+      "href": "https://www.pciconcursos.com.br/noticias/pirapora-do-bom-jesus-sp-abre-editais-de-concurso-e-processo-seletivo-para-diversos-cargos"
+    },
+    {
+      "text": "prefeitura de guarulhos - sp abre novos concursos para cargos de nível superior",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-novos-concursos-para-cargos-de-nivel-superior"
+    },
+    {
+      "text": "câmara de arujá - sp retifica concurso público com salários de até r$ 15,6 mil",
+      "href": "https://www.pciconcursos.com.br/noticias/camara-de-aruja-sp-retifica-concurso-publico-com-salarios-de-ate-15-6-mil"
+    },
+    {
+      "text": "prefeitura de bauru - sp abre concursos públicos para diversos cargos",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bauru-sp-abre-concursos-publicos-para-diversos-cargos"
+    },
+    {
+      "text": "câmara de presidente prudente - sp retifica edital de concurso público",
+      "href": "https://www.pciconcursos.com.br/noticias/camara-de-presidente-prudente-sp-retifica-edital-de-concurso-publico"
+    },
+    {
+      "text": "câmara de rio das ostras - rj abre concurso com salários de até r$ 5,7 mil",
+      "href": "https://www.pciconcursos.com.br/noticias/camara-de-rio-das-ostras-rj-abre-concurso-com-salarios-de-ate-5-7-mil"
+    },
+    {
+      "text": "cesama de juiz de fora - mg abre concurso público com salários de até r$ 9 mil",
+      "href": "https://www.pciconcursos.com.br/noticias/cesama-de-juiz-de-fora-mg-abre-concurso-publico-com-salarios-de-ate-9-mil"
+    },
+    {
+      "text": "prefeitura de ipatinga - mg abre concurso público para diversos cargos",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ipatinga-mg-abre-concurso-publico-para-diversos-cargos"
+    },
+    {
+      "text": "prefeitura de paracatu - mg abre concurso público com 40 vagas para guarda civil municipal",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paracatu-mg-abre-concurso-publico-com-40-vagas-para-guarda-civil-municipal"
+    },
+    {
+      "text": "prefeitura de pouso alegre - mg abre concurso com 50 vagas para guarda civil municipal",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pouso-alegre-mg-abre-concurso-com-50-vagas-para-guarda-civil-municipal"
+    },
+    {
+      "text": "cbmmg abre vagas para cursos de formação de oficiais e soldados",
+      "href": "https://www.pciconcursos.com.br/noticias/cbmmg-abre-vagas-para-cursos-de-formacao-de-oficiais-e-soldados"
+    },
+    {
+      "text": "saae de passos - mg retifica concurso para diversos níveis de escolaridade",
+      "href": "https://www.pciconcursos.com.br/noticias/saae-de-passos-mg-retifica-concurso-para-diversos-niveis-de-escolaridade"
+    },
+    {
+      "text": "prefeitura de vitória - es abre concurso público com 32 vagas",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-es-abre-concurso-publico-com-32-vagas"
+    },
+    {
+      "text": "mp-es publica retificações de edital de concurso público",
+      "href": "https://www.pciconcursos.com.br/noticias/mp-es-publica-retificacoes-de-edital-de-concurso-publico"
+    },
+    {
+      "text": "prefeitura de telêmaco borba - pr abre concurso com vagas para guarda municipal e agente de trânsito",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-telemaco-borba-pr-abre-concurso-com-vagas-para-guarda-municipal-e-agente-de-transito"
+    },
+    {
+      "text": "prefeitura de carlos barbosa - rs publica editais para concurso e processo seletivo",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carlos-barbosa-rs-publica-editais-para-concurso-e-processo-seletivo"
+    },
+    {
+      "text": "samae de urussanga - sc abre concurso com 12 vagas e cadastro de reserva",
+      "href": "https://www.pciconcursos.com.br/noticias/samae-de-urussanga-sc-abre-concurso-com-12-vagas-e-cadastro-de-reserva"
+    },
+    {
+      "text": "sedes - df publica edital com vagas para técnicos e especialistas em desenvolvimento e assistência social",
+      "href": "https://www.pciconcursos.com.br/noticias/sedes-df-publica-edital-com-vagas-para-tecnicos-e-especialistas-em-desenvolvimento-e-assistencia-social"
+    },
+    {
+      "text": "pcdf - df retifica edital com 150 vagas para delegado de polícia",
+      "href": "https://www.pciconcursos.com.br/noticias/pcdf-df-retifica-edital-com-150-vagas-para-delegado-de-policia"
+    },
+    {
+      "text": "unifap abre concurso público para técnico-administrativo em educação",
+      "href": "https://www.pciconcursos.com.br/noticias/unifap-abre-concurso-publico-para-tecnico-administrativo-em-educacao"
+    },
+    {
+      "text": "prefeitura de ji-paraná - ro publica editais de concursos nas secretarias de saúde e educação",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ji-parana-ro-publica-editais-de-concursos-nas-secretarias-de-saude-e-educacao"
+    },
+    {
+      "text": "detran - al retifica concurso público para analistas e assistentes de trânsito",
+      "href": "https://www.pciconcursos.com.br/noticias/detran-al-retifica-concurso-publico-para-analistas-e-assistentes-de-transito"
+    },
+    {
+      "text": "sefaz - ce: aberto concurso público para auditor-fiscal com salário de r$ 16 mil",
+      "href": "https://www.pciconcursos.com.br/noticias/sefaz-ce-aberto-concurso-publico-para-auditor-fiscal-com-salario-de-16-mil"
+    },
+    {
+      "text": "prefeitura de são josé de ribamar - ma retifica concurso com vagas para professores",
+      "href": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-ribamar-ma-retifica-concurso-com-vagas-para-professores"
+    },
+    {
+      "text": "política de\n                    privacidade e cancelamento",
+      "href": "https://www.pciconcursos.com.br/politica-de-privacidade/"
+    },
+    {
+      "text": "",
+      "href": "https://whatsapp.com/channel/0029VaHULn4BFLgS0MkR0M0d"
+    },
+    {
+      "text": "",
+      "href": "https://t.me/pciconcursos"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/company/pciconcursos/posts/"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/pciconcursos"
+    },
+    {
+      "text": "",
+      "href": "https://x.com/pciconcursos"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/pciconcursos_oficial"
+    },
+    {
+      "text": "derived:prova-c03-tipo-001.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016/prova-c03-tipo-001.pdf"
+    },
+    {
+      "text": "derived:gabarito.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016/gabarito.pdf"
+    },
+    {
+      "text": "derived:prova-c03-tipo-001.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016/prova-c03-tipo-001.pdf"
+    },
+    {
+      "text": "derived:gabarito.pdf",
+      "href": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016/gabarito.pdf"
+    }
+  ]
+}

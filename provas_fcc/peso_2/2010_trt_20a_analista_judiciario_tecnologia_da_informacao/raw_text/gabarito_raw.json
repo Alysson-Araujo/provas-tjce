@@ -1,0 +1,16 @@
+{
+  "method": "native_text",
+  "tool": "pdfplumber",
+  "tool_version": "0.11.9",
+  "extracted_at": "2026-05-23T22:37:22.588194+00:00",
+  "char_count": 1597,
+  "content_chars": 1358,
+  "needs_ocr": true,
+  "pages": [
+    {
+      "page": 1,
+      "text": "pcimarkpci MDAwMDowMDAwOjAwMDA6MDAwMDowMDAwOmZmZmY6YmIxMzpkZjUy:VGh1LCAyMSBNYXkgMjAyNiAxOTowMzo1MSAtMDMwMA==\nTribunal Regional do Trabalho da 20ª Região\nConcurso Público - Analista Judiciário e Técnico Judiciário\nDivulgação do Gabarito\nPort/C. Espec./Discursiva\nCargo ou Opção: A01 - AN JUD - ÁREA APOIO ESPEC - ESPEC TEC\nINFORMAÇÃO\nTipo Gabarito: 1\n001 - C 011 - D 021 - C 031 - A 041 - E 051 - A\n002 - A 012 - A 022 - B 032 - D 042 - E 052 - D\n003 - B 013 - E 023 - A 033 - D 043 - E 053 - B\n004 - D 014 - B 024 - E 034 - C 044 - A 054 - C\n005 - E 015 - C 025 - D 035 - D 045 - E 055 - A\n006 - D 016 - C 026 - C 036 - D 046 - D 056 - C\n007 - B 017 - E 027 - C 037 - B 047 - B 057 - B\n008 - E 018 - A 028 - E 038 - A 048 - A 058 - D\n009 - C 019 - B 029 - B 039 - A 049 - B 059 - E\n010 - A 020 - D 030 - E 040 - B 050 - C 060 - A\nPortuguês/C. Específicos\nCargo ou Opção: C03 - TÉC JUD - ÁREA APOIO ESPEC - ESPEC TEC\nINFORMAÇÃO\nTipo Gabarito: 5\n001 - C 011 - C 021 - A 031 - D 041 - A 051 - D\n002 - D 012 - A 022 - E 032 - A 042 - A 052 - B\n003 - E 013 - D 023 - E 033 - B 043 - E 053 - E\n004 - E 014 - B 024 - B 034 - E 044 - A 054 - E\n005 - B 015 - A 025 - C 035 - E 045 - B 055 - C\n006 - A 016 - B 026 - D 036 - C 046 - D 056 - T\n007 - D 017 - E 027 - C 037 - A 047 - C 057 - T\n008 - A 018 - D 028 - B 038 - C 048 - D 058 - T\n009 - C 019 - E 029 - D 039 - D 049 - A 059 - T\n010 - B 020 - C 030 - T 040 - B 050 - B 060 - T\nT = Questão Atribuída a Todos os Candidatos\n(cid:10) (cid:13) r b . m o c . s o s r u c n o c o i c p . w w wwww.pcioconcursos.com.br(cid:13)(cid:10) www.pciconcursos.com.br"
+    }
+  ],
+  "exam_folder": "provas_fcc/peso_2/2010_trt_20a_analista_judiciario_tecnologia_da_informacao"
+}

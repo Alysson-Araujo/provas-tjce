@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista de Controle Externo - Tecnologia da Informação",
+  "ano": 2009,
+  "orgao_catalogo": "TCE/GO",
+  "banca": "FCC",
+  "peso": 1,
+  "match_pci": {
+    "cargo": "Analista de Controle Externo - Tecnologia da Informação",
+    "ano": 2009,
+    "orgao": "TCE/GO",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-de-controle-externo-tecnologia-da-informacao-tce-go-fcc-2009"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/12941193/a281ddec8a73/prova_j10_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/12941193/fa773e118d13/gabaritos_tce_go_2009.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

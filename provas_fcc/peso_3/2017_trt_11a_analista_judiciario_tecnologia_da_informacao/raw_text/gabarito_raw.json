@@ -1,0 +1,16 @@
+{
+  "method": "native_text",
+  "tool": "pdfplumber",
+  "tool_version": "0.11.9",
+  "extracted_at": "2026-05-22T22:17:51.067545+00:00",
+  "char_count": 981,
+  "content_chars": 824,
+  "needs_ocr": true,
+  "pages": [
+    {
+      "page": 1,
+      "text": "pcimarkpci MDAwMDowMDAwOjAwMDA6MDAwMDowMDAwOmZmZmY6YmIxMzpkZjUy:VGh1LCAyMSBNYXkgMjAyNiAxOTowMjozNCAtMDMwMA==\nTribunal Regional do Trabalho da 11ª Região\nManaus/AM e Boa Vista/RR - Analista e Técnico Judiciário\nDivulgação do gabarito\nNúmero do caderno Cargo ou opção\n00511511 K11 - ANALISTA JUD -APOIO ESP- TECNOLOGIA DA INFORMAÇÃO\nTipo gabarito\n5\nC. Gerais / C. Específicos\n001 - C 011 - C 021 - B 031 - A 041 - B 051 - B 061 - E\n002 - B 012 - D 022 - C 032 - C 042 - A 052 - A 062 - B\n003 - A 013 - D 023 - A 033 - C 043 - D 053 - B 063 - A\n004 - D 014 - E 024 - D 034 - A 044 - C 054 - D 064 - D\n005 - E 015 - E 025 - D 035 - D 045 - E 055 - B 065 - A\n006 - D 016 - C 026 - D 036 - D 046 - C 056 - C 066 - E\n007 - D 017 - B 027 - A 037 - A 047 - A 057 - C 067 - D\n008 - A 018 - E 028 - C 038 - E 048 - D 058 - E 068 - B\n009 - A 019 - A 029 - B 039 - B 049 - B 059 - A 069 - E\n010 - A 020 - E 030 - A 040 - E 050 - E 060 - C 070 - D\nwww.pciconcursos.com.br www.pciconcursos.com.br"
+    }
+  ],
+  "exam_folder": "provas_fcc/peso_3/2017_trt_11a_analista_judiciario_tecnologia_da_informacao"
+}

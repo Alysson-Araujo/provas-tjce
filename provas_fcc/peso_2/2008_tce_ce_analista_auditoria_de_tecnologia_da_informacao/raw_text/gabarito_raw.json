@@ -1,0 +1,16 @@
+{
+  "method": "native_text",
+  "tool": "pdfplumber",
+  "tool_version": "0.11.9",
+  "extracted_at": "2026-05-23T22:37:20.193358+00:00",
+  "char_count": 1048,
+  "content_chars": 812,
+  "needs_ocr": true,
+  "pages": [
+    {
+      "page": 1,
+      "text": "pcimarkpci MDAwMDowMDAwOjAwMDA6MDAwMDowMDAwOmZmZmY6YmIxMzpkZjUy:VGh1LCAyMSBNYXkgMjAyNiAxOTowNDowMCAtMDMwMA==\nB02 - tipo 1\n001 - C 018 - B 035 - D 052 - C 069 - C 086 - E\n002 - E 019 - C 036 - E 053 - A 070 - E 087 - D\n003 - B 020 - B 037 - A 054 - E 071 - E 088 - A\n004 - D 021 - A 038 - D 055 - B 072 - D 089 - B\n005 - A 022 - D 039 - B 056 - D 073 - A 090 - D\n006 - D 023 - E 040 - E 057 - A 074 - B 091 - C\n007 - E 024 - D 041 - D 058 - B 075 - C 092 - A\n008 - C 025 - A 042 - C 059 - C 076 - C 093 - E\n009 - B 026 - B 043 - B 060 - D 077 - B 094 - B\n010 - A 027 - C 044 - D 061 - B 078 - E 095 - D\n011 - C 028 - E 045 - E 062 - A 079 - D 096 - B\n012 - E 029 - A 046 - A 063 - B 080 - A 097 - C\n013 - D 030 - C 047 - C 064 - C 081 - E 098 - A\n014 - B 031 - A 048 - E 065 - D 082 - C 099 - D\n015 - A 032 - D 049 - B 066 - E 083 - B 100 - E\n016 - E 033 - C 050 - A 067 - A 084 - C\n017 - C 034 - B 051 - E 068 - D 085 - A\n(cid:10) (cid:13) r b . m o c . s o s r u c n o c i c p . w w wwww.pciconcursos.com.br(cid:13)(cid:10) www.pciconcursos.com.br"
+    }
+  ],
+  "exam_folder": "provas_fcc/peso_2/2008_tce_ce_analista_auditoria_de_tecnologia_da_informacao"
+}

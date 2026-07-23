@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "ano": 2016,
+  "orgao_catalogo": "TRT 14ª",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+    "ano": 2016,
+    "orgao": "TRT 14ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-14-fcc-2016"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/24224855/cc3aa6cd6c88/prova_c03_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/24224855/51ed60690d7e/gabarito.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

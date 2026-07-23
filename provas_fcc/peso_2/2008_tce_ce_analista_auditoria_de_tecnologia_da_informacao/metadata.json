@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista - Auditoria de Tecnologia da Informação",
+  "ano": 2008,
+  "orgao_catalogo": "TCE/CE",
+  "banca": "FCC",
+  "peso": 2,
+  "match_pci": {
+    "cargo": "Analista - Auditoria de Tecnologia da Informação",
+    "ano": 2008,
+    "orgao": "TCE/CE",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-auditoria-de-tecnologia-da-informacao-tce-ce-fcc-2008"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/11429746/f99c0ec81b62/prova.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/11429746/284627dfb664/gabarito_final.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

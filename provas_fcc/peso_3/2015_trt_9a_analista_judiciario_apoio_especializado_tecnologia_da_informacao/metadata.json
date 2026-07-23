@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "ano": 2015,
+  "orgao_catalogo": "TRT 9ª",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+    "ano": 2015,
+    "orgao": "TRT 9ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-9-fcc-2015"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/23621286/586ef4ce4d60/prova_d04_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/23621286/a4dbb980ca90/gabaritos.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

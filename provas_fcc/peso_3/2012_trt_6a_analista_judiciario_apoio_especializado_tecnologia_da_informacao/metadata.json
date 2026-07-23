@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Apoio Especializado/Tecnologia da Informação",
+  "ano": 2012,
+  "orgao_catalogo": "TRT 6ª",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Apoio Especializado/Tecnologia da Informação",
+    "ano": 2012,
+    "orgao": "TRT 6ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-apoio-especializado-tecnologia-da-informacao-trt-6-fcc-2012"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/17725104/5658bba2ec64/prova_t20_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/17725104/1045d70c097a/gabaritos.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

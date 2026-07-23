@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Agente Fiscal de Renda - Tecnologia da Informação",
+  "ano": 2009,
+  "orgao_catalogo": "SEFAZ/SP",
+  "banca": "FCC",
+  "peso": 1,
+  "match_pci": {
+    "cargo": "Agente Fiscal de Renda - Tecnologia da Informação",
+    "ano": 2009,
+    "orgao": "SEFAZ/SP",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/agente-fiscal-de-renda-tecnologia-da-informacao-sefaz-sp-fcc-2009"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/12244713/fe4fcabd32cb/prova_b02_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/12244713/6a62f4aa973d/gabaritos_sefaz.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

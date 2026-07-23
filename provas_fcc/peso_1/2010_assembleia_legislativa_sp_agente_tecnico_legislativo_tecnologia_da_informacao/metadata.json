@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Agente Técnico Legislativo - Tecnologia da Informação",
+  "ano": 2010,
+  "orgao_catalogo": "Assembleia Legislativa/SP",
+  "banca": "FCC",
+  "peso": 1,
+  "match_pci": {
+    "cargo": "Agente Técnico Legislativo - Tecnologia da Informação",
+    "ano": 2010,
+    "orgao": "Assembleia Legislativa/SP",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/agente-tecnico-legislativo-tecnologia-da-informacao-assembleia-legislativa-sp-fcc-2010"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/14383867/e8322ed68daa/prova_q17_tipo_001.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/14383867/508215b48aa7/gabaritos_alesp.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2010,
+  "orgao_catalogo": "TRT 20ª",
+  "banca": "FCC",
+  "peso": 2,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Tecnologia da Informação",
+    "ano": 2010,
+    "orgao": "TRT 20ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-20-fcc-2010"
+  },
+  "links_extraidos": {
+    "prova_url": "https://www.pciconcursos.com.br/provas/14660015/83be1608c9ee/analista_administrativo_informatica_prova.pdf",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/14660015/03c63e9493d5/gabaritos_trt_20.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}

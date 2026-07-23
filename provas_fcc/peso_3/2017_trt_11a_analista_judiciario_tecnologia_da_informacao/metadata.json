@@ -1,0 +1,21 @@
+{
+  "cargo_catalogo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2017,
+  "orgao_catalogo": "TRT 11ª",
+  "banca": "FCC",
+  "peso": 3,
+  "match_pci": {
+    "cargo": "Analista Judiciário - Tecnologia da Informação",
+    "ano": 2017,
+    "orgao": "TRT 11ª",
+    "page_url": "https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-11-fcc-2017"
+  },
+  "links_extraidos": {
+    "prova_url": "https://t.me/share/url?url=https://www.pciconcursos.com.br/provas/download/analista-judiciario-tecnologia-da-informacao-trt-11-fcc-2017&text=Prova%3A+Analista+Judici%C3%A1rio+-+Tecnologia+da+Informa%C3%A7%C3%A3o+-+TRT+11%C2%AA",
+    "gabarito_url": "https://www.pciconcursos.com.br/provas/25807168/430a8358fd48/gabarito.pdf"
+  },
+  "arquivos_esperados": {
+    "prova": "prova.pdf",
+    "gabarito": "gabarito.pdf"
+  }
+}
